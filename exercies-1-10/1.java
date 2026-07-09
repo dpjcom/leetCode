@@ -34,7 +34,7 @@ Follow-up: Can you come up with an algorithm that is less than O(n2) time comple
 
 import java.util.Arrays;
 
-class Solution {
+class Exercies1 {
   public int[] twoSum(int[] nums, int target) {
     for (int y = 0; y < nums.length; y++) {
       for (int x = y + 1; x < nums.length; x++) {
@@ -47,7 +47,7 @@ class Solution {
   }
 
   public static void main(String[] args) {
-    Solution sol = new Solution();
+    Exercies1 sol = new Exercies1();
 
     int[] result = sol.twoSum(new int[] { 2, 7, 11, 15 }, 9);
 
