@@ -31,7 +31,7 @@ Output: [3,3]
 
 import java.util.Arrays;
 
-class Solution {
+class Exercies1plus {
   public int[] twoSum(int[] nums, int target) {
     int[] numersUsed = new int[nums.length];
     int numbersAdded = 0;
@@ -77,7 +77,7 @@ class Solution {
   }
 
   public static void main(String[] args) {
-    Solution sol = new Solution();
+    Exercies1plus sol = new Exercies1plus();
 
     int[] result = sol.twoSum(new int[] { 2, 4, 24, 52, 3, 6, 8 }, 10);
 
